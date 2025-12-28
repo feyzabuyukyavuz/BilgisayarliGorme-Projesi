@@ -1,0 +1,15 @@
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme.csproj.AssemblyReference.cache
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\MainWindow.g.cs
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\App.g.cs
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme_MarkupCompile.cache
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme_MarkupCompile.lref
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\bin\Debug\BilgisayarlaGörme.exe.config
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\bin\Debug\BilgisayarlaGörme.exe
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\bin\Debug\BilgisayarlaGörme.pdb
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\MainWindow.baml
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme.g.resources
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme.Properties.Resources.resources
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme.csproj.GenerateResource.cache
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme.csproj.CoreCompileInputs.cache
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme.exe
+C:\Users\feyza\source\repos\BilgisayarlaGörme\BilgisayarlaGörme\obj\Debug\BilgisayarlaGörme.pdb
